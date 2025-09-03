@@ -1,0 +1,6 @@
+reportlab==4.0.4
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0.post1
+numpy>=1.24,<3
+
+
